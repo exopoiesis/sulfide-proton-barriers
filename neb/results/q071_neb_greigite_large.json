@@ -1,0 +1,23 @@
+{
+  "mineral": "greigite",
+  "model": "MACE-MP-0 large",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "formula": "Fe6S8",
+  "n_atoms": 14,
+  "E_pristine_eV": 97980345136.15486,
+  "S_pair_indices": [
+    6,
+    13
+  ],
+  "S_pair_distance_A": 0.0724243756301486,
+  "E_config1_eV": 1734182441.3074439,
+  "E_config2_eV": 2182786507.7652183,
+  "neb_error": "Atoms object has no calculator.",
+  "comparison_table": {
+    "pentlandite_MACE_medium": "0.96 eV",
+    "mackinawite_DFT_lit": "1.12 eV",
+    "Fe3Ni_DFT_lit": "0.70 eV"
+  },
+  "total_time_s": 772.6843087673187
+}

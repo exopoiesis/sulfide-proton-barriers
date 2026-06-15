@@ -1,0 +1,42 @@
+{
+  "mineral": "pentlandite",
+  "model": "MACE-MP-0 large",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "formula": "Fe3Ni6S8",
+  "n_atoms": 17,
+  "E_pristine_eV": -92.16693247444584,
+  "S_pair_indices": [
+    9,
+    12
+  ],
+  "S_pair_distance_A": 2.8244429626521517,
+  "E_config1_eV": -89.45184804269846,
+  "E_config2_eV": -89.03251318167997,
+  "neb_converged": true,
+  "E_a_eV": 1.289546361573656,
+  "neb_energies_eV": [
+    0.0,
+    -0.7130122804765904,
+    0.375760979881008,
+    1.289546361573656,
+    0.8756073655719234,
+    0.2510104090564482,
+    -0.09951879099935468,
+    -0.5321023684397943,
+    -1.37757333024868,
+    -1.4852634593076743,
+    -1.2956668867902437,
+    -0.7736080699795451,
+    -0.11860585813359137
+  ],
+  "D_H_cm2s": 1.2681690014204628e-24,
+  "tau_200nm_s": 157707687048005.53,
+  "hop_distance_A": 2.8244429626521517,
+  "comparison_table": {
+    "pentlandite_MACE_medium": "0.96 eV",
+    "mackinawite_DFT_lit": "1.12 eV",
+    "Fe3Ni_DFT_lit": "0.70 eV"
+  },
+  "total_time_s": 538.631049156189
+}

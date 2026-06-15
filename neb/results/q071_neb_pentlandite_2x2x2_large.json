@@ -1,0 +1,48 @@
+{
+  "mineral": "pentlandite",
+  "model": "MACE-MP-0 large",
+  "device": "cuda",
+  "cell_type": "2x2x2 supercell",
+  "purpose": "size convergence test",
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "vram_gb": 12.9,
+  "formula": "Fe24Ni48S64",
+  "n_atoms": 136,
+  "E_pristine_eV": -737.3354597955657,
+  "S_pair_indices": [
+    9,
+    63
+  ],
+  "S_pair_distance_A": 2.8244429626521406,
+  "E_endpointA_eV": -728.8581503279249,
+  "E_endpointB_eV": -728.9495912273609,
+  "neb_converged": true,
+  "E_a_eV": 1.4315948296986107,
+  "neb_energies_eV": [
+    0.0,
+    -1.52039189821528,
+    -0.9734353427528504,
+    -0.5075913554870795,
+    -0.7562663253830806,
+    -0.0030733829216842423,
+    0.8271944973467953,
+    1.4315948296986107,
+    1.2120472387115342,
+    1.1984914200694448,
+    -0.7229313615861201,
+    -1.553214576362393,
+    -0.0914408994359519
+  ],
+  "D_H_cm2s": 5.0346368599594056e-27,
+  "tau_200nm_s": 3.972481145375252e+16,
+  "hop_distance_A": 2.8244429626521406,
+  "E_a_primitive_eV": 1.29,
+  "size_convergence_delta_eV": 0.1415948296986107,
+  "comparison_table": {
+    "pentlandite_primitive_MACE_large": "1.29 eV",
+    "pentlandite_primitive_MACE_medium": "0.96 eV",
+    "mackinawite_DFT_lit": "1.12 eV",
+    "Fe3Ni_DFT_lit": "0.70 eV"
+  },
+  "total_time_s": 3803.7437291145325
+}

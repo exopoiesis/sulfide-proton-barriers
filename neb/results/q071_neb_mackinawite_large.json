@@ -1,0 +1,77 @@
+{
+  "mineral": "mackinawite",
+  "model": "MACE-MP-0 large",
+  "device": "cuda",
+  "structure": "P4/nmm (129), layered FeS",
+  "supercell": "3x3x2",
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "formula": "Fe36S36",
+  "n_atoms": 72,
+  "cell_A": [
+    11.022,
+    11.022,
+    10.066
+  ],
+  "E_pristine_eV": -487.2877612467114,
+  "intra_S_pair_indices": [
+    2,
+    10
+  ],
+  "intra_S_pair_distance_A": 3.6739999999999986,
+  "inter_S_pair_indices": [
+    14,
+    67
+  ],
+  "inter_S_pair_distance_A": 3.4912350781042782,
+  "intra_E_endpointA_eV": -476.86002280371656,
+  "intra_E_endpointB_eV": -476.86002280371656,
+  "intra_neb_converged": true,
+  "intra_E_a_eV": 0.4402457538608928,
+  "intra_neb_energies_eV": [
+    0.0,
+    0.015292280186770313,
+    0.05592573767859221,
+    0.1972677098153781,
+    0.3609590637681208,
+    0.4300074413431503,
+    0.4402457538608928,
+    0.4318622438380544,
+    0.35764346294342886,
+    0.17566446968862692,
+    0.052709079268652204,
+    0.015292674089380398,
+    5.684341886080802e-14
+  ],
+  "inter_E_endpointA_eV": -476.88863980780974,
+  "inter_E_endpointB_eV": -476.88863980780974,
+  "inter_neb_converged": true,
+  "inter_E_a_eV": 4.188309317999483,
+  "inter_neb_energies_eV": [
+    0.0,
+    0.37471433415447564,
+    1.326298231972487,
+    2.456641733518552,
+    4.188309317999483,
+    3.2174591348244235,
+    1.9619430288984177,
+    1.582512705980264,
+    1.6447170042443986,
+    1.67165954836247,
+    1.6732159502431614,
+    0.7834799758962276,
+    0.0
+  ],
+  "intra_D_H_cm2s": 4.878618944415391e-10,
+  "intra_tau_200nm_s": 0.40995208332256045,
+  "inter_D_H_cm2s": 1.9325837578479753e-73,
+  "inter_tau_200nm_s": 1.0348839950031951e+63,
+  "dominant_pathway": "intra-layer",
+  "E_a_dominant_eV": 0.4402457538608928,
+  "comparison_table": {
+    "mackinawite_DFT_lit": "1.12 eV",
+    "pentlandite_MACE_large": "1.29 eV",
+    "pentlandite_MACE_medium": "0.96 eV",
+    "Fe3Ni_DFT_lit": "0.70 eV"
+  },
+  "total_time_s": 3075.8970787525177
+}

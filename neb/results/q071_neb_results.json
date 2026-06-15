@@ -1,0 +1,63 @@
+{
+  "method": "MACE-MP-0 medium, CI-NEB",
+  "system": "Ni6Fe3S8 + H",
+  "n_atoms": 18,
+  "lattice_a": 10.07,
+  "n_images": 7,
+  "barrier_forward_eV": 0.1195,
+  "barrier_reverse_eV": 0.1195,
+  "barrier_effective_eV": 0.1195,
+  "delta_E_eV": 0.0,
+  "jump_distance_A": 4.3,
+  "D_H_cm2s": 0.0001761,
+  "log10_D": -3.8,
+  "tau_200nm_s": 1.135e-06,
+  "T_K": 298.15,
+  "nu0_Hz": 10000000000000.0,
+  "verdict": "LOW_BARRIER",
+  "energy_profile_eV": [
+    0.0,
+    0.1195,
+    -0.1431,
+    -0.4905,
+    -0.5865,
+    -0.7512,
+    -0.6173,
+    -0.7681,
+    0.0
+  ],
+  "reaction_coordinate": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "h_start_pos": [
+    8.514,
+    5.477,
+    4.74
+  ],
+  "h_end_pos": [
+    5.477,
+    8.514,
+    4.74
+  ],
+  "neb_time_s": 1050.0,
+  "n_h_candidates_tested": 8,
+  "all_insertion_energies_eV": [
+    -2.555,
+    -2.555,
+    -2.555,
+    -2.555,
+    -2.452,
+    -2.452,
+    -1.587,
+    -1.587
+  ],
+  "accuracy_note": "MACE-MP-0 medium: ±0.1–0.3 eV for sulfide barriers"
+}

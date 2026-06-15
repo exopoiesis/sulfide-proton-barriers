@@ -1,0 +1,79 @@
+{
+  "method": "MACE-MP-0 medium, CI-NEB, vacancy mechanism",
+  "system": "Ni6Fe3S8 + H (S-vacancy hopping)",
+  "mechanism": "vacancy",
+  "n_atoms_pristine": 17,
+  "n_atoms_neb": 16,
+  "lattice_a": 10.07,
+  "n_images": 7,
+  "vacancy_pair": {
+    "s_index_1": 10,
+    "s_index_2": 13,
+    "ss_distance_A": 2.855,
+    "pos_vac1": [
+      8.637,
+      8.637,
+      8.627
+    ],
+    "pos_vac2": [
+      3.621,
+      1.423,
+      3.612
+    ]
+  },
+  "e_pristine_eV": -92.3418,
+  "e_config1_eV": -89.2416,
+  "e_config2_eV": -89.2139,
+  "barrier_forward_eV": 1.1433,
+  "barrier_reverse_eV": 0.9591,
+  "barrier_effective_eV": 0.9591,
+  "delta_E_eV": 0.1842,
+  "hop_distance_A": 10.221,
+  "D_H_cm2s": 6.3899e-18,
+  "log10_D": -17.19,
+  "tau_200nm_s": 31299000.0,
+  "T_K": 298.15,
+  "nu0_Hz": 10000000000000.0,
+  "verdict": "VERY_HIGH_BARRIER_VACANCY",
+  "energy_profile_eV": [
+    0.0,
+    -0.502,
+    1.1433,
+    0.1195,
+    -0.8937,
+    -1.3728,
+    -1.2995,
+    -1.2974,
+    0.1842
+  ],
+  "reaction_coordinate": [
+    0.0,
+    0.1431,
+    0.2912,
+    0.3516,
+    0.4611,
+    0.5652,
+    0.688,
+    0.8375,
+    1.0
+  ],
+  "h_start_pos": [
+    9.306,
+    8.82,
+    8.547
+  ],
+  "h_end_pos": [
+    4.242,
+    1.342,
+    3.761
+  ],
+  "h_displacement_from_S_vac1_A": 0.58,
+  "h_displacement_from_S_vac2_A": 0.592,
+  "neb_time_s": 1260.1,
+  "comparison": {
+    "interstitial_Ea_eV": 0.12,
+    "interstitial_D_cm2s": 0.0001147,
+    "ratio_D_interstitial_over_vacancy": 17953326176518.8
+  },
+  "accuracy_note": "MACE-MP-0 medium: ±0.1–0.3 eV for sulfide barriers. Vacancy mechanism: H substitutes S in S-vacancy, hops to neighbor S-vacancy."
+}

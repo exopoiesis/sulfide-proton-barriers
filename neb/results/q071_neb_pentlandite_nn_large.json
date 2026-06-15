@@ -1,0 +1,55 @@
+{
+  "mineral": "pentlandite",
+  "model": "MACE-MP-0 large",
+  "device": "cuda",
+  "hop_type": "nearest-neighbor S-S",
+  "purpose": "NN hop barrier (longer S-S distance ~3.5 A)",
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "formula": "Fe3Ni6S8",
+  "n_atoms": 17,
+  "E_pristine_eV": -92.16693247444584,
+  "S_pair_indices": [
+    10,
+    14
+  ],
+  "S_pair_distance_A": 3.1287293062126675,
+  "shortest_SS_distance_A": 2.824442962652152,
+  "all_SS_distances_A": [
+    2.824442962652152,
+    2.8244429626521526,
+    2.824442962652153,
+    2.824442962652154,
+    2.8244429626521557,
+    2.8244429626521566,
+    2.84096719951426,
+    2.8409671995142625,
+    2.8409671995142647,
+    2.8476814302291005
+  ],
+  "E_endpointA_eV": -83.00714541599743,
+  "E_endpointB_eV": -83.00714541599743,
+  "neb_converged": true,
+  "E_a_eV": 0.0,
+  "neb_energies_eV": [
+    0.0,
+    -1.0704286344305132,
+    -1.1201265919381882,
+    -1.1367528482481077,
+    -1.1223198133185406,
+    -1.0370444532568541,
+    -0.8625083566317784,
+    -0.7362651831899711,
+    -0.6126044497755174,
+    -0.9239169409809875,
+    -1.3898653685032372,
+    -0.8607328220659554,
+    0.0
+  ],
+  "comparison_table": {
+    "pentlandite_shortest_MACE_large": "1.29 eV",
+    "pentlandite_shortest_MACE_medium": "0.96 eV",
+    "mackinawite_DFT_lit": "1.12 eV",
+    "Fe3Ni_DFT_lit": "0.70 eV"
+  },
+  "total_time_s": 336.9027943611145
+}
